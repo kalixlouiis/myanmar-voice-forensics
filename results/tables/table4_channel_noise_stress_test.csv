@@ -1,0 +1,9 @@
+condition,short_label,ssl_low_auc,ssl_low_std,prosody_auc,prosody_std,asv_spoof_eer_pct
+Clean (16 kHz),"Clean
+(16 kHz)",1.0,0.0,0.61875,0.18791620472966136,48.75
+Light Noise (25 dB),"Light Noise
+(25 dB)",1.0,0.0,0.625,0.18853878911247945,42.5
+Noisy Room (15 dB),"Noisy Room
+(15 dB)",0.9875,0.024999999999999998,0.65,0.1704772712123232,50.0
+Phone Call (300–3400Hz),"Phone Call
+(300–3400Hz)",0.98125,0.037500000000000006,0.6875,0.19764235376052372,52.5
